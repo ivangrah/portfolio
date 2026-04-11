@@ -1,0 +1,503 @@
+<!DOCTYPE html>
+<html lang="fr">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Portfolio</title>
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link
+        href="https://fonts.googleapis.com/css2?family=Syne:wght@400;600;700;800&family=DM+Sans:ital,wght@0,300;0,400;0,500;1,300&display=swap"
+        rel="stylesheet">
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.4.0/css/all.min.css">
+    <link rel="stylesheet" href="style.css">
+    <script src="script.js" defer></script>
+    
+
+  
+</head>
+
+<body>
+
+    <!-- Curseur custom -->
+    <div class="cursor" id="cursor"></div>
+    <div class="cursor-ring" id="cursorRing"></div>
+
+    <!-- ── NAVBAR ── -->
+    <nav id="navbar">
+        <a href="#hero" class="nav-logo">Ivan.dev</a>
+        <ul class="nav-links" id="navLinks">
+            <li><a href="#apropos">À propos</a></li>
+            <li><a href="#competences">Compétences</a></li>
+            <li><a href="#projets">Projets</a></li>
+            <li><a href="#contact" class="nav-cta">Me contacter</a></li>
+        </ul>
+        <button class="burger" id="burger" aria-label="Menu">
+            <span></span><span></span><span></span>
+        </button>
+    </nav>
+
+    <!-- ── HERO ── -->
+    <section id="hero">
+        <div class="hero-bg">
+            <div class="blob blob-1"></div>
+            <div class="blob blob-2"></div>
+            <div class="dots-grid"></div>
+        </div>
+
+        <div class="hero-inner">
+            <div class="hero-content">
+                <div class="hero-badge">
+                    <span class="badge-dot"></span>
+                    Disponible · Abidjan, Côte d'Ivoire
+                </div>
+
+                <h1 class="hero-title">
+                    Bonjour, je suis<br>
+                    <span class="accent">Ivan Grah</span>
+                </h1>
+
+                <p class="hero-desc">
+                    Développeur <strong>Fullstack Junior</strong> passionné — étudiant en 2e année d'Informatique
+                    et Génie Logiciel. Je crée des applications web modernes, du PHP au React,
+                    en passant par les bases de données MySQL.
+                </p>
+
+                <div class="hero-btns">
+                    <a href="#projets" class="btn-primary">
+                        <i class="fa-solid fa-rocket"></i> Voir mes projets
+                    </a>
+                    <a href="https://github.com/ivangrah" target="_blank" class="btn-outline">
+                        <i class="fa-brands fa-github"></i> GitHub
+                    </a>
+                </div>
+            </div>
+
+            <div class="hero-visual">
+                <div class="avatar-wrap">
+                    <div class="avatar-ring"></div>
+                    <div class="avatar-circle">IG</div>
+                    <div class="stat-card">
+                        <div class="stat-icon"><i class="fa-solid fa-code"></i></div>
+                        <div>
+                            <div class="stat-num">5+</div>
+                            <div class="stat-lbl">Projets réalisés</div>
+                        </div>
+                    </div>
+                    <div class="stat-card">
+                        <div class="stat-icon" style="background:var(--vio-lt);color:var(--violet)"><i
+                                class="fa-solid fa-graduation-cap"></i></div>
+                        <div>
+                            <div class="stat-num">2e</div>
+                            <div class="stat-lbl">Année informatique</div>
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- ── À PROPOS ── -->
+    <section id="apropos">
+        <div class="section-inner">
+            <div class="about-grid">
+
+                <div class="about-visual reveal">
+                    <div class="about-card-main">
+                        <div class="initials">IG</div>
+                        <div class="name">Ivan Grah</div>
+                        <div class="role">Développeur Junior Fullstack - Étudiant</div>
+                        <div class="location">
+                            <i class="fa-solid fa-location-dot"></i> Abidjan, Côte d'Ivoire
+                        </div>
+                    </div>
+                    <div class="about-card-mini">
+                        <div class="mini-label">GitHub</div>
+                        <div class="mini-val">@ivangrah</div>
+                    </div>
+                </div>
+
+                <div class="about-text reveal" style="transition-delay:.15s">
+                    <div class="section-tag">À Propos De Moi</div>
+                    <h3>Passionné par la Technologie<br> depuis mon enfance</h3>
+                    <p>
+                        Je suis étudiant en 2e année d'Informatique et Génie Logiciel à Abidjan.
+                        Mon quotidien, c'est construire des applications web complètes —
+                        du backend PHP/MySQL jusqu'au frontend React.
+                    </p>
+                    <p>
+                        Je développe Actuellement PREMMAR BOUTIQUES, une vraie boutique e-commerce avec
+                        paiement intégré via FedaPay, ainsi que plusieurs applications académiques
+                        et personnelles disponibles sur GitHub.
+                    </p>
+                    <p>
+                        En dehors du code, je suis passionné par les séries d'animation combat, je suis aussi editeur, developpeur de jeux vidéo,
+                        et toujours à la recherche de nouveaux défis techniques.
+                    </p>
+                    <div class="about-info">
+                        <div class="info-item">
+                            <span class="info-lbl">Formation</span>
+                            <span class="info-val">Informatique & GL</span>
+                        </div>
+                        <div class="info-item">
+                            <span class="info-lbl">Niveau</span>
+                            <span class="info-val">2e Année</span>
+                        </div>
+                        <div class="info-item">
+                            <span class="info-lbl">Localisation</span>
+                            <span class="info-val">Abidjan, CI</span>
+                        </div>
+                        <div class="info-item">
+                            <span class="info-lbl">Environnement</span>
+                            <span class="info-val">Ubuntu · LAMPP</span>
+                            <span class="info-val">Windows ·WAMPP</span>
+
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- ── COMPÉTENCES ── -->
+    <section id="competences">
+        <div class="section-inner">
+            <div class="reveal">
+                <div class="section-tag">Ce que je maîtrise</div>
+                <h2 class="section-title">Mes compétences</h2>
+                <p class="section-sub">Un stack polyvalent du backend au frontend, avec une vraie expérience en
+                    production.</p>
+            </div>
+
+            <div class="skills-grid">
+
+                <div class="skill-cat reveal" style="transition-delay:.05s">
+                    <div class="skill-cat-icon"><i class="fa-solid fa-server"></i></div>
+                    <h4>Backend</h4>
+                    <div class="skill-tags">
+                        <span class="skill-tag">PHP</span>
+                        <span class="skill-tag">PDO</span>
+                        <span class="skill-tag">Laravel</span>
+                        <span class="skill-tag">Sessions</span>
+                        <span class="skill-tag">REST API</span>
+                        <span class="skill-tag">Tomcat</span>
+                        <span class="skill-tag">Java Servlet</span>
+                    </div>
+                </div>
+
+                <div class="skill-cat reveal" style="transition-delay:.10s">
+                    <div class="skill-cat-icon" style="background:var(--vio-lt);color:var(--violet)"><i
+                            class="fa-solid fa-laptop-code"></i></div>
+                    <h4>Frontend</h4>
+                    <div class="skill-tags">
+                        <span class="skill-tag violet">HTML5</span>
+                        <span class="skill-tag violet">CSS3</span>
+                        <span class="skill-tag violet">JavaScript</span>
+                        <span class="skill-tag violet">React</span>
+                        <span class="skill-tag violet">Angular</span>
+                        <span class="skill-tag violet">Flexbox</span>
+                        <span class="skill-tag violet">CSS Grid</span>
+                    </div>
+                </div>
+
+
+                    <div class="skill-cat reveal" style="transition-delay:.15s">
+                        <div class="skill-cat-icon"><i class="fa-solid fa-paint-brush"></i></div>
+                        <h4>DESIGN</h4>
+                        <div class="skill-tags">
+                            <span class="skill-tag">UI/UX </span>
+                            <span class="skill-tag">WORDPRESS</span>
+                            <span class="skill-tag">CANVAS</span>
+                            <span class="skill-tag">FONT-AWESOME</span>
+                        
+                       
+                        </div>
+                    </div>
+
+                <div class="skill-cat reveal" style="transition-delay:.15s">
+                    <div class="skill-cat-icon"><i class="fa-solid fa-database"></i></div>
+                    <h4>Base de données</h4>
+                    <div class="skill-tags">
+                        <span class="skill-tag">MySQL</span>
+                        <span class="skill-tag">phpMyAdmin</span>
+                        <span class="skill-tag">Merise</span>
+                        <span class="skill-tag">MCD / MLD</span>
+                        <span class="skill-tag">SQL</span>
+                        <span class="skill-tag">LAMPP</span>
+                    </div>
+                </div>
+
+                <div class="skill-cat reveal" style="transition-delay:.20s">
+                    <div class="skill-cat-icon" style="background:var(--vio-lt);color:var(--violet)"><i
+                            class="fa-solid fa-tools"></i></div>
+                    <h4>Outils & DevOps</h4>
+                    <div class="skill-tags">
+                        <span class="skill-tag violet">Git & GitHub</span>
+                        <span class="skill-tag violet">GitHub Pages</span>
+                        <span class="skill-tag violet">VS Code</span>
+                        <span class="skill-tag violet">Ubuntu Linux</span>
+                        <span class="skill-tag violet">FedaPay</span>
+                        <span class="skill-tag violet">Apache NetBeans</span>
+                        <span class="skill-tag violet">Eclipse</span>
+                        <span class="skill-tag violet">IntelliJ IDEA</span>
+
+                    </div>
+                </div>
+
+            </div>
+        </div>
+    </section>
+
+    <!-- ── PROJETS ── -->
+    <section id="projets">
+        <div class="section-inner">
+            <div class="reveal">
+                <div class="section-tag">Ce que j'ai construit</div>
+                <h2 class="section-title">Mes projets</h2>
+                <p class="section-sub">Des projets réels, du code propre, des problèmes résolus.</p>
+            </div>
+
+            <div class="projects-grid">
+
+                <div class="project-card reveal" style="transition-delay:.05s">
+                    <div class="project-thumb" style="background:linear-gradient(135deg,#EEF2FF,#F5F0FF)">
+                        <div class="project-thumb-bg">BOUTIQUE EN LIGNE</div>
+                    </div>
+                    <div class="project-body">
+                        <div class="project-tags">
+                            <span class="project-tag">PHP</span>
+                            <span class="project-tag">MySQL</span>
+                            <span class="project-tag v">FedaPay</span>
+                        </div>
+                        <div class="project-title">PREMMAR BOUTIQUES</div>
+                        <div class="project-desc">
+                            E-commerce complet pour une quincaillerie — catalogue produits, système
+                            de commande, paiement en ligne via FedaPay, gestion des statuts commandes.
+                        </div>
+                        <div class="project-links">
+                            <a href="https://github.com/ivangrah" target="_blank" class="proj-link">
+                                <i class="fa-brands fa-github"></i> Code source <i class="fa-solid fa-arrow-right"></i>
+                            </a>
+                        </div>
+                    </div>
+                </div>
+
+
+                <div class="project-card reveal" style="transition-delay:.15s">
+                    <div class="project-thumb" style="background:linear-gradient(135deg,#dcfce7,#bbf7d0)">
+                        <div class="project-thumb-bg">CRUD</div>
+                    </div>
+                    <div class="project-body">
+                        <div class="project-tags">
+                            <span class="project-tag v">React</span>
+                            <span class="project-tag">Laravel</span>
+                            <span class="project-tag g">REST API</span>
+                        </div>
+                        <div class="project-title">React × Laravel CRUD</div>
+                        <div class="project-desc">
+                            Application fullstack de gestion de produits — React
+                            en frontend, Laravel en API REST. Déployée sur GitHub Pages
+                            avec ngrok pour les tests mobiles.
+                        </div>
+                        <div class="project-links">
+                            <a href="https://ivangrah.github.io" target="_blank" class="proj-link">
+                                <i class="fa-solid fa-globe"></i> Démo live <i class="fa-solid fa-arrow-right"></i>
+                            </a>
+                            <a href="https://github.com/ivangrah" target="_blank" class="proj-link ghost">
+                                <i class="fa-brands fa-github"></i> GitHub
+                            </a>
+                        </div>
+                    </div>
+                </div>
+
+                <div class="project-card reveal" style="transition-delay:.20s">
+                    <div class="project-thumb" style="background:linear-gradient(135deg,#fce7f3,#fbcfe8)">
+                        <div class="project-thumb-bg">JEU</div>
+                    </div>
+                    <div class="project-body">
+                        <div class="project-tags">
+                            <span class="project-tag">JavaScript</span>
+                            <span class="project-tag v">Canvas</span>
+                        </div>
+                        <div class="project-title">Snake Game 2D</div>
+                        <div class="project-desc">
+                            Jeu snake classique en JavaScript vanilla avec Canvas HTML5.
+                            Scores, niveaux de vitesse, animations fluides.
+                            Déployé sur GitHub Pages.
+                        </div>
+                        <div class="project-links">
+                            <a href="https://ivangrah.github.io/snake-game-2D" target="_blank" class="proj-link">
+                                <i class="fa-solid fa-gamepad"></i> Jouer <i class="fa-solid fa-arrow-right"></i>
+                            </a>
+                            <a href="https://github.com/ivangrah" target="_blank" class="proj-link ghost">
+                                <i class="fa-brands fa-github"></i> GitHub
+                            </a>
+                        </div>
+                    </div>
+                </div>
+
+                <div class="project-card reveal" style="transition-delay:.25s">
+                    <div class="project-thumb" style="background:linear-gradient(135deg,#e0f2fe,#bae6fd)">
+                        <div class="project-thumb-bg">CRUD</div>
+                    </div>
+                    <div class="project-body">
+                        <div class="project-tags">
+                            <span class="project-tag">Angular</span>
+                            <span class="project-tag v">TypeScript</span>
+                        </div>
+                        <div class="project-title">Angular CRUD App</div>
+                        <div class="project-desc">
+                            Gestion de données en Angular 19 avec ChangeDetectorRef
+                            pour les mises à jour UI en temps réel.
+                            Architecture composants et services propre.
+                        </div>
+                        <div class="project-links">
+                            <a href="https://github.com/ivangrah" target="_blank" class="proj-link">
+                                <i class="fa-brands fa-github"></i> Code source <i class="fa-solid fa-arrow-right"></i>
+                            </a>
+                        </div>
+                    </div>
+                </div>
+
+                <div class="project-card reveal" style="transition-delay:.30s">
+                    <div class="project-thumb" style="background:linear-gradient(135deg,#f5f0ff,#e9d5ff)">
+                        <div class="project-thumb-bg">SYSTEME DE CALCULE </div>
+                    </div>
+                    <div class="project-body">
+                        <div class="project-tags">
+                            <span class="project-tag">JavaScript</span>
+                            <span class="project-tag g">HTML/CSS</span>
+                        </div>
+                        <div class="project-title">Calculatrice</div>
+                        <div class="project-desc">
+                            Calculatrice web responsive avec animations et
+                            gestion complète des opérations. Déployée sur GitHub Pages.
+                        </div>
+                        <div class="project-links">
+                            <a href="https://ivangrah.github.io/calculatrice" target="_blank" class="proj-link">
+                                <i class="fa-solid fa-globe"></i> Démo live <i class="fa-solid fa-arrow-right"></i>
+                            </a>
+                        </div>
+                    </div>
+                </div>
+
+            </div>
+        </div>
+    </section>
+
+    <!-- ── CONTACT ── -->
+    <section id="contact">
+        <div class="section-inner">
+            <div class="reveal">
+                <div class="section-tag">Restons en contact</div>
+                <h2 class="section-title">Me contacter</h2>
+                <p class="section-sub">Une idée de projet ? Un stage ? N'hésitez pas à m'écrire.</p>
+            </div>
+
+            <div class="contact-wrap">
+                <div class="reveal">
+                    <div class="contact-info">
+                        <h3>Parlons de votre projet</h3>
+                        <p>Disponible pour des missions freelance, des stages ou des collaborations académiques.</p>
+
+                        <div class="contact-items">
+                            <div class="contact-item">
+                                <div class="contact-item-icon"><i class="fa-solid fa-envelope"></i></div>
+                                <div class="contact-item-text">
+                                    <div class="lbl">Email</div>
+                                    <div class="val">desirejeanivangrah@gmail.com</div>
+                                </div>
+                            </div>
+                            <div class="contact-item">
+                                <div class="contact-item-icon"><i class="fa-solid fa-phone"></i></div>
+                                <div class="contact-item-text">
+                                    <div class="lbl">Téléphone</div>
+                                    <div class="val">+225 05 66 28 93 94</div>
+                                </div>
+                            </div>
+
+                            <div class="contact-item">
+                                <div class="contact-item-icon"><i class="fa-solid fa-location-dot"></i></div>
+                                <div class="contact-item-text">
+                                    <div class="lbl">Localisation</div>
+                                    <div class="val">Abidjan, Côte d'Ivoire</div>
+                                </div>
+                            </div>
+
+                            <div class="contact-item">
+                                <div class="contact-item-icon"><i class="fa-solid fa-file-pdf"></i></div>
+                                <div class="contact-item-text">
+                                    <div class="lbl"><label for="CV">CV</label></div>
+                                    <div class="val"><a href="CV.docx" target="_blank" class="btn">Télécharger</a></div>
+                                </div>
+                            </div>
+                        </div>
+
+                        <div class="socials">
+                            <a href="https://github.com/ivangrah" target="_blank" class="social-link" title="GitHub">
+                                <i class="fa-brands fa-github"></i>
+                            </a>
+                            <a href="https://www.linkedin.com/in/ivangrah" target="_blank" class="social-link" title="LinkedIn">
+                                <i class="fa-brands fa-linkedin-in"></i>
+                            </a>
+                            <a href="https://www.facebook.com/ivangrah" target="_blank" class="social-link" title="Facebook">
+                                <i class="fa-brands fa-facebook-f"></i>
+                            </a>
+                            <a href="https://wa.me/2250566289394" target="_blank" class="social-link" title="WhatsApp">
+                                <i class="fa-brands fa-whatsapp"></i>
+                            </a>
+                        </div>
+                    </div>
+                </div>
+
+                <div class="contact-form reveal" style="transition-delay:.15s">
+                <form action="https://formspree.io/f/TON_ID" method="POST">
+                        <div class="form-row">
+                            <div class="form-group">
+                                <label for="fname">Prénom</label>
+                                <input type="text" id="fname" placeholder="Jean" required>
+                            </div>
+                            <div class="form-group">
+                                <label for="lname">Nom</label>
+                                <input type="text" id="lname" placeholder="Dupont" required>
+                            </div>
+                        </div>
+                        <div class="form-group">
+                            <label for="femail">Email</label>
+                            <input type="email" id="femail" placeholder="jean@exemple.com" required>
+                        </div>
+                        <div class="form-group">
+                            <label for="fsujet">Sujet</label>
+                            <input type="text" id="fsujet" placeholder="Proposition de stage / Projet...">
+                        </div>
+                        <div class="form-group">
+                            <label for="fmsg">Message</label>
+                            <textarea id="fmsg" placeholder="Décrivez votre projet ou votre demande..."
+                                required></textarea>
+                        </div>
+                        <button type="submit" class="btn-submit" id="submitBtn">
+                            <i class="fa-solid fa-paper-plane"></i> Envoyer le message
+                        </button>
+                    </form>
+                </div>
+            </div>
+        </div>
+    </section>
+f
+    <!-- ── FOOTER ── -->
+    <footer>
+        <div class="footer-logo">Ivan Grah</div>
+        <p>Conçu & développé par <span>Ivan Grah</span> · Abidjan 2026</p>
+        <p style="margin-top:6px;font-size:.78rem;opacity:.5">Développeur Fullstack · Informatique & Génie Logiciel</p>
+    </footer>
+
+    <!-- Bouton retour en haut -->
+    <button id="totop" onclick="window.scrollTo({top:0,behavior:'smooth'})" title="Haut de page">
+        <i class="fa-solid fa-arrow-up"></i>
+    </button>
+
+   
+</body>
+
+</html>
