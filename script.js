@@ -41,19 +41,20 @@ async function handleSubmit(e) {
 
   const btn = document.getElementById('submitBtn');
 
-  // Récupération des données du formulaire
+  // IDs corrects selon ton HTML
   const data = {
-    name: document.getElementById('name').value,
-    email: document.getElementById('email').value,
-    message: document.getElementById('message').value
+    prenom:  document.getElementById('fname').value,
+    nom:     document.getElementById('lname').value,
+    email:   document.getElementById('femail').value,
+    sujet:   document.getElementById('fsujet').value,
+    message: document.getElementById('fmsg').value
   };
 
-  // État : envoi en cours
   btn.innerHTML = '<i class="fa-solid fa-spinner fa-spin"></i> Envoi...';
   btn.disabled = true;
 
   try {
-    const response = await fetch("https://formspree.io/f/TON_ID", {
+    const response = await fetch("https://formspree.io/f/mojpgrql", {
       method: "POST",
       headers: {
         "Content-Type": "application/json",
@@ -63,7 +64,6 @@ async function handleSubmit(e) {
     });
 
     if (response.ok) {
-      // ✅ Succès
       btn.innerHTML = '<i class="fa-solid fa-check"></i> Message envoyé !';
       btn.style.background = 'linear-gradient(135deg,#22c55e,#16a34a)';
       e.target.reset();
@@ -75,7 +75,6 @@ async function handleSubmit(e) {
       }, 3000);
 
     } else {
-      // ❌ Erreur serveur
       const json = await response.json();
       btn.innerHTML = '<i class="fa-solid fa-xmark"></i> Échec de l\'envoi';
       btn.style.background = 'linear-gradient(135deg,#ef4444,#b91c1c)';
@@ -89,7 +88,6 @@ async function handleSubmit(e) {
     }
 
   } catch (err) {
-    // ❌ Erreur réseau
     btn.innerHTML = '<i class="fa-solid fa-xmark"></i> Erreur réseau';
     btn.style.background = 'linear-gradient(135deg,#ef4444,#b91c1c)';
     btn.disabled = false;
@@ -101,4 +99,3 @@ async function handleSubmit(e) {
     }, 3000);
   }
 }
-    
