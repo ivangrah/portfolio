@@ -1553,4 +1553,34 @@
           scroll-behavior: auto !important;
       }
   }
+
+  /* ── LOGOS PROJETS ── */
+  .project-thumb {
+      display: flex;
+      align-items: center;
+      justify-content: center;
+  }
+
+  .project-logo {
+      position: relative;
+      z-index: 2;
+      width: 88px;
+      height: 88px;
+      object-fit: contain;
+      filter: drop-shadow(0 10px 20px rgba(0, 0, 0, .22));
+      transition: transform .4s ease;
+  }
+
+  .project-logo-lg {
+      width: 112px;
+      height: 112px;
+  }
+
+  .thumb-light .project-logo {
+      filter: drop-shadow(0 8px 16px rgba(0, 0, 0, .12));
+  }
+
+  .project-card:hover .project-logo {
+      transform: scale(1.08);
+  }
   
