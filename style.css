@@ -1125,7 +1125,7 @@
 
   /* ── FOOTER ── */
   footer {
-      background: var(--text);
+      background: #0F0F1A;
       color: rgba(255, 255, 255, .7);
       padding: 40px 5%;
       text-align: center;
