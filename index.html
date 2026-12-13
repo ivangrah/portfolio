@@ -39,7 +39,7 @@
 
     <!-- ── NAVBAR ── -->
     <nav id="navbar">
-        <a href="#hero" class="nav-logo">pyrodev</a>
+        <a href="#hero" class="nav-logo"><span class="logo-mark">&lt;/&gt;</span>pyrodev</a>
         <ul class="nav-links" id="navLinks">
             <li><a href="#apropos">À propos</a></li>
             <li><a href="#competences">Compétences</a></li>
@@ -47,9 +47,15 @@
             <li><a href="#parcours">Parcours</a></li>
             <li><a href="#contact" class="nav-cta">Me contacter</a></li>
         </ul>
-        <button class="burger" id="burger" aria-label="Menu" aria-controls="navLinks" aria-expanded="false">
-            <span></span><span></span><span></span>
-        </button>
+        <div class="nav-actions">
+            <button class="theme-toggle" id="themeToggle" aria-label="Basculer entre thème clair et sombre">
+                <span class="theme-opt active" data-theme="light"><i class="fa-solid fa-moon"></i></span>
+                <span class="theme-opt" data-theme="dark"><i class="fa-solid fa-sun"></i></span>
+            </button>
+            <button class="burger" id="burger" aria-label="Menu" aria-controls="navLinks" aria-expanded="false">
+                <span></span><span></span><span></span>
+            </button>
+        </div>
     </nav>
 
     <!-- ── HERO ── -->
@@ -57,7 +63,7 @@
         <div class="hero-bg">
             <div class="blob blob-1"></div>
             <div class="blob blob-2"></div>
-            <div class="dots-grid"></div>
+            <div class="blob blob-3"></div>
         </div>
 
         <div class="hero-inner">
@@ -68,7 +74,7 @@
                 </div>
 
                 <h1 class="hero-title">
-                    Bonjour, je suis<br>
+                    Bonjour, je suis
                     <span class="accent">Ivan Grah</span>
                 </h1>
 
@@ -78,12 +84,20 @@
                     de Laravel et Python/FastAPI jusqu'à React, en passant par PostgreSQL.
                 </p>
 
+                <div class="hero-techs">
+                    <span class="tech-chip"><i class="fa-brands fa-laravel" style="color:#FF2D20"></i> Laravel</span>
+                    <span class="tech-chip"><i class="fa-brands fa-react" style="color:#61DAFB"></i> React</span>
+                    <span class="tech-chip"><i class="fa-brands fa-python" style="color:#3776AB"></i> Python</span>
+                    <span class="tech-chip"><i class="fa-solid fa-bolt" style="color:#009688"></i> FastAPI</span>
+                    <span class="tech-chip"><i class="fa-solid fa-database" style="color:#336791"></i> PostgreSQL</span>
+                </div>
+
                 <div class="hero-btns">
                     <a href="#projets" class="btn-primary">
                         <i class="fa-solid fa-rocket"></i> Voir mes projets
                     </a>
                     <a href="CV_Ivan_Grah.pdf" target="_blank" class="btn-outline">
-                        <i class="fa-solid fa-file-arrow-down"></i> Mon CV
+                        <i class="fa-solid fa-file-lines"></i> Mon CV
                     </a>
                     <a href="https://github.com/ivangrah" target="_blank" class="btn-outline">
                         <i class="fa-brands fa-github"></i> GitHub
@@ -92,26 +106,38 @@
             </div>
 
             <div class="hero-visual">
-                <div class="avatar-wrap">
-                    <div class="avatar-ring"></div>
-                    <div class="avatar-circle avatar-photo">
+                <div class="portrait-orbit">
+                    <span class="orbit-ring orbit-1"></span>
+                    <span class="orbit-ring orbit-2"></span>
+                    <span class="orbit-ring orbit-3"></span>
+
+                    <div class="portrait-circle">
                         <img src="assets/profile.jpg" alt="Portrait d'Ivan Grah">
                     </div>
-                    <div class="stat-card">
-                        <div class="stat-icon"><i class="fa-solid fa-code"></i></div>
+
+                    <div class="float-chip float-top-left">Fullstack</div>
+
+                    <div class="float-card float-top-right">
+                        <div class="float-icon"><i class="fa-solid fa-graduation-cap"></i></div>
                         <div>
-                            <div class="stat-num" data-count="10" data-suffix="+">10+</div>
-                            <div class="stat-lbl">Projets réalisés</div>
+                            <div class="float-num">3<sup>e</sup></div>
+                            <div class="float-lbl">Année informatique ·<br>Génie Logiciel</div>
                         </div>
                     </div>
-                    <div class="stat-card">
-                        <div class="stat-icon" style="background:var(--vio-lt);color:var(--violet)"><i
-                                class="fa-solid fa-graduation-cap"></i></div>
+
+                    <div class="float-card float-bottom-left">
+                        <div class="float-icon"><i class="fa-solid fa-code"></i></div>
                         <div>
-                            <div class="stat-num">3e</div>
-                            <div class="stat-lbl">Année informatique</div>
+                            <div class="float-num" data-count="10" data-suffix="+">10+</div>
+                            <div class="float-lbl">Projets réalisés</div>
                         </div>
                     </div>
+
+                    <div class="float-chip float-bottom-right">+5 Techs</div>
+
+                    <span class="orb orb-1"></span>
+                    <span class="orb orb-2"></span>
+                    <span class="orb orb-3"></span>
                 </div>
             </div>
         </div>

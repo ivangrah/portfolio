@@ -228,3 +228,20 @@ const tryAutoplay = () => {
 };
 
 window.addEventListener('load', tryAutoplay);
+
+/* ── Thème clair / sombre ── */
+const themeToggle = document.getElementById('themeToggle');
+const themeOpts = themeToggle.querySelectorAll('.theme-opt');
+const rootEl = document.documentElement;
+
+function applyTheme(theme) {
+  rootEl.dataset.theme = theme;
+  themeOpts.forEach(opt => opt.classList.toggle('active', opt.dataset.theme === theme));
+  localStorage.setItem('portfolio-theme', theme);
+}
+
+themeToggle.addEventListener('click', () => {
+  applyTheme(rootEl.dataset.theme === 'dark' ? 'light' : 'dark');
+});
+
+applyTheme(localStorage.getItem('portfolio-theme') || 'light');
